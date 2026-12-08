@@ -1,5 +1,38 @@
 # Releases
 
+## v3.35.3
+
+### @tiptap/core
+
+#### Patch Changes
+
+- 9468280: Pressing Enter with text selected inside a code block or heading in a list item no longer throws `TransformError: Inconsistent open depths` or leaves the selection deleted without splitting.
+- 8edc4d2: `errorOnInvalidContent` now also rejects invalid nesting when the JSON content is an array of nodes.
+
+### @tiptap/extension-image
+
+#### Patch Changes
+
+- 9059f18: Escape double quotes and backslashes in link and image titles when serializing to Markdown, so the link or image is not lost on the next parse.
+
+### @tiptap/extension-link
+
+#### Patch Changes
+
+- 9059f18: Escape double quotes and backslashes in link and image titles when serializing to Markdown, so the link or image is not lost on the next parse.
+
+### @tiptap/extension-list
+
+#### Patch Changes
+
+- e17c4c0: Fixed Markdown serialization throwing on an empty ordered list item (for example `1. text\n2. `): the parsed item now gets an empty paragraph, as an empty bullet list item does
+
+### @tiptap/suggestion
+
+#### Patch Changes
+
+- bfa5786: Pressing Escape during IME composition no longer dismisses the active suggestion.
+
 ## v3.35.2
 
 ### @tiptap/extension-drag-handle

@@ -1,5 +1,9 @@
 # @tiptap/extension-unique-id
 
+## 3.35.3
+
+No changes in this release.
+
 ## 3.35.2
 
 ### Patch Changes
